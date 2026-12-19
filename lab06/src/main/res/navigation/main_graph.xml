@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main_graph" app:startDestination="@id/listFragment">
+    <fragment android:id="@+id/listFragment" android:name="dev.android.lab06.ui.ListFragment" android:label="Покедекс" />
+    <fragment android:id="@+id/detailFragment" android:name="dev.android.lab06.ui.DetailFragment" android:label="Покемон">
+        <argument android:name="pokemonKey" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/favoriteFragment" android:name="dev.android.lab06.ui.FavoriteFragment" android:label="Избранное" />
+</navigation>

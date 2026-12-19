@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical" android:padding="20dp" android:background="#F5F5EF">
+    <TextView android:id="@+id/heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Покедекс" android:textSize="30sp" android:textStyle="bold" android:textColor="#202C27" />
+    <Button android:id="@+id/favorites" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Избранное" />
+    <LinearLayout android:id="@+id/search_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/query" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:hint="Имя, например pikachu" android:inputType="textNoSuggestions" android:singleLine="true" android:imeOptions="actionSearch" android:autofillHints="" />
+        <Button android:id="@+id/search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Найти" />
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent"
+        android:layout_height="4dp" android:indeterminate="true" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp"
+        android:textColor="#495F54" android:accessibilityLiveRegion="polite" />
+    <Button android:id="@+id/retry" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Повторить" android:visibility="gone" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false" />
+    <LinearLayout android:id="@+id/pages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:id="@+id/previous" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Назад" />
+        <TextView android:id="@+id/page" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center" />
+        <Button android:id="@+id/next" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Далее" />
+    </LinearLayout>
+    <Button android:id="@+id/refresh" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Обновить страницу" />
+</LinearLayout>
